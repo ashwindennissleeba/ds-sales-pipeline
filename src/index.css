@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply font-sans text-slate-800 antialiased dark:text-slate-100; }
+  [dir='rtl'] body { font-family: 'IBM Plex Sans Arabic', Inter, system-ui, sans-serif; }
+  input[type='number']::-webkit-inner-spin-button { opacity: .4; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { @apply rounded-full bg-slate-300 dark:bg-navy-700; }
+  ::-webkit-scrollbar-track { background: transparent; }
+}
+.overdue-row { @apply bg-red-50/70 dark:bg-red-950/30; }
+.kanban-scroll { scroll-snap-type: x proximity; }
+.kanban-col { scroll-snap-align: start; }
+@media print { aside, header { display: none !important; } main { overflow: visible !important; } }

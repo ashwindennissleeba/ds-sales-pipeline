@@ -1,0 +1,11 @@
+project_id = "ds-sales-pipeline"
+
+[auth]
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
+
+[functions.backup]
+verify_jwt = false
+
+[functions.reminders-digest]
+verify_jwt = false
